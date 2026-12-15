@@ -1,0 +1,13 @@
+{
+  "model_designation": "anthropic-model-7-internal",
+  "public_api_enabled": false,
+  "rsp_version": "3.4-dec2026",
+  "assessments": {
+    "misalignment_risk": "low-elevated",
+    "automated_ai_rnd": "uncertain"
+  },
+  "monitoring": {
+    "no_cot_audit": true,
+    "immutable_test_logs": true
+  }
+}
